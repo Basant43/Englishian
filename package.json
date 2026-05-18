@@ -1,0 +1,20 @@
+{
+  "name": "englishian-academy-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium futuristic responsive website for Englishian Academy.",
+  "scripts": {
+    "start": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "framer-motion": "latest",
+    "gsap": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "latest",
+    "three": "latest",
+    "vite": "latest"
+  }
+}
